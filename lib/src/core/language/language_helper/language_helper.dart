@@ -1,5 +1,5 @@
 import 'package:base_structure/src/core/language/language_helper/language_manager.dart';
-import 'package:base_structure/src/core/navigation/navigation_helper.dart';
+import 'package:base_structure/src/core/navigation/app_router.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 
@@ -20,7 +20,7 @@ enum Languages {
       Languages.values.map((e) => e.title).toList();
 
   static setLocale(Languages lang) {
-    NavigationHelper.navigatorKey.currentContext!.setLocale(lang.locale);
+    navigatorKey.currentContext!.setLocale(lang.locale);
   }
 
   static setLocaleWithContext(BuildContext context, Languages lang) {
@@ -34,7 +34,7 @@ enum Languages {
 
   static Languages get currentLanguage {
     final currentLocale = EasyLocalization.of(
-      NavigationHelper.currentContext!,
+      navigatorKey.currentContext!,
     )!.locale;
     return Languages.values.firstWhere(
       (element) => element.locale == currentLocale,

@@ -1,5 +1,4 @@
 import 'package:base_structure/src/core/navigation/app_routes.dart';
-import 'package:base_structure/src/core/navigation/navigation_helper.dart';
 import 'package:base_structure/src/core/utils/app_toast.dart';
 import 'package:base_structure/src/features/auth/presentation/login/login_screen.dart';
 import 'package:base_structure/src/features/layout/layout_screen.dart';
@@ -17,7 +16,7 @@ class AppRouter {
   //   return router;
   // }
 
-  static GoRouter get _router => GoRouter.of(NavigationHelper.currentContext!);
+  static GoRouter get _router => GoRouter.of(navigatorKey.currentContext!);
 
   static bool get canPop => _router.canPop();
 

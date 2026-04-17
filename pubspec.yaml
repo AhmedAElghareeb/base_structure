@@ -16,6 +16,7 @@ dependencies:
   equatable: ^2.0.8
   dartz: ^0.10.1
   flutter_bloc: ^9.1.1
+  webview_flutter: ^4.13.1
   # DI
   get_it: ^9.2.0
   # Language
@@ -32,6 +33,15 @@ dependencies:
   fluttertoast: ^9.0.0
   # Refresh
   pull_to_refresh: ^2.0.0
+  # ui
+  transparent_image: ^2.0.1
+  flutter_svg: ^2.2.3
+  async_button_handler: ^0.1.0+2
+  percent_indicator: ^4.2.5
+  qr_flutter_new: ^1.0.2
+  barcode_widget: ^2.0.4
+  dropdown_search: ^6.0.2
+  country_code_picker: ^3.4.1
 
 dev_dependencies:
   flutter_test:

@@ -1,4 +1,4 @@
-import 'package:base_structure/src/core/navigation/navigation_helper.dart';
+import 'package:base_structure/src/core/navigation/app_router.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttertoast/fluttertoast.dart';
@@ -59,13 +59,12 @@ class AppToast {
     BuildContext? context,
     int? duration,
   }) {
-    final targetContext =
-        context ?? NavigationHelper.navigatorKey.currentContext;
+    final targetContext = context ?? navigatorKey.currentContext;
     if (targetContext == null) return;
 
     final overlayState =
         Overlay.maybeOf(targetContext, rootOverlay: true) ??
-        NavigationHelper.navigatorKey.currentState?.overlay;
+        navigatorKey.currentState?.overlay;
 
     if (overlayState == null) {
       showSnackBar(
@@ -123,7 +122,7 @@ class AppToast {
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4.r)),
     );
     ScaffoldMessenger.of(
-      context ?? NavigationHelper.navigatorKey.currentContext!,
+      context ?? navigatorKey.currentContext!,
     ).showSnackBar(snackBar);
   }
 

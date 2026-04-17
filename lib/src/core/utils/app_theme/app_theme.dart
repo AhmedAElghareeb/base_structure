@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class AppTheme {
   static ThemeData get light {
-    return ThemeData();
+    return ThemeData(fontFamily: 'IBMPlexSansArabic');
     // const colors = lightColors; // Use the light colors instance
     //
     // return ThemeData(
@@ -107,7 +106,7 @@ class AppTheme {
   }
 
   static ThemeData get dark {
-    return ThemeData();
+    return ThemeData(fontFamily: 'IBMPlexSansArabic');
     // const colors = darkColors; // Use the dark colors instance
     //
     // return ThemeData(
@@ -212,53 +211,53 @@ class AppTheme {
     // );
   }
 
-// static TextTheme _getTextTheme(AppColorsExtension colors) {
-//   return TextTheme(
-//     headlineLarge: TextStyle(
-//       color: colors.primary,
-//       fontSize: AppRadius.bR24,
-//       fontWeight: FontWeight.w700,
-//     ),
-//     headlineMedium: TextStyle(
-//       color: colors.primary,
-//       fontSize: AppRadius.bR20,
-//       fontWeight: FontWeight.w700,
-//     ),
-//     headlineSmall: TextStyle(
-//       color: colors.primary,
-//       fontSize: AppRadius.bR18,
-//       fontWeight: FontWeight.w700,
-//     ),
-//     titleLarge: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR16,
-//       fontWeight: FontWeight.w600,
-//     ),
-//     titleMedium: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR14,
-//       fontWeight: FontWeight.w600,
-//     ),
-//     titleSmall: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR12,
-//       fontWeight: FontWeight.w600,
-//     ),
-//     bodyLarge: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR10,
-//       fontWeight: FontWeight.w500,
-//     ),
-//     bodyMedium: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR16,
-//       fontWeight: FontWeight.w600,
-//     ),
-//     bodySmall: TextStyle(
-//       color: colors.text,
-//       fontSize: AppRadius.bR6,
-//       fontWeight: FontWeight.w600,
-//     ),
-//   );
-// }
+  // static TextTheme _getTextTheme(AppColorsExtension colors) {
+  //   return TextTheme(
+  //     headlineLarge: TextStyle(
+  //       color: colors.primary,
+  //       fontSize: AppRadius.bR24,
+  //       fontWeight: FontWeight.w700,
+  //     ),
+  //     headlineMedium: TextStyle(
+  //       color: colors.primary,
+  //       fontSize: AppRadius.bR20,
+  //       fontWeight: FontWeight.w700,
+  //     ),
+  //     headlineSmall: TextStyle(
+  //       color: colors.primary,
+  //       fontSize: AppRadius.bR18,
+  //       fontWeight: FontWeight.w700,
+  //     ),
+  //     titleLarge: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR16,
+  //       fontWeight: FontWeight.w600,
+  //     ),
+  //     titleMedium: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR14,
+  //       fontWeight: FontWeight.w600,
+  //     ),
+  //     titleSmall: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR12,
+  //       fontWeight: FontWeight.w600,
+  //     ),
+  //     bodyLarge: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR10,
+  //       fontWeight: FontWeight.w500,
+  //     ),
+  //     bodyMedium: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR16,
+  //       fontWeight: FontWeight.w600,
+  //     ),
+  //     bodySmall: TextStyle(
+  //       color: colors.text,
+  //       fontSize: AppRadius.bR6,
+  //       fontWeight: FontWeight.w600,
+  //     ),
+  //   );
+  // }
 }

@@ -1,4 +1,4 @@
-import 'package:base_structure/src/core/navigation/navigation_helper.dart';
+import 'package:base_structure/src/core/navigation/app_router.dart';
 import 'package:base_structure/src/core/network/api_endpoints.dart';
 import 'package:base_structure/src/core/utils/interceptor.dart';
 import 'package:base_structure/src/core/utils/settings.dart';
@@ -25,8 +25,7 @@ Future<void> setupDi() async {
                 contentType: 'application/json',
                 headers: {
                   'Accept-Language':
-                      (NavigationHelper.currentContext!.locale.languageCode ==
-                          'ar')
+                      (navigatorKey.currentContext!.locale.languageCode == 'ar')
                       ? 'ar'
                       : 'en',
                   'Accept-device': 'mobile',
@@ -48,7 +47,7 @@ Future<void> setupDi() async {
           contentType: 'application/json',
           headers: {
             'Accept-Language':
-                (NavigationHelper.currentContext!.locale.languageCode == 'ar')
+                (navigatorKey.currentContext!.locale.languageCode == 'ar')
                 ? 'ar'
                 : 'en',
             'Accept-device': 'mobile',
@@ -64,7 +63,7 @@ class LanguageInterceptor extends Interceptor {
   @override
   void onRequest(RequestOptions options, RequestInterceptorHandler handler) {
     options.headers['Accept-Language'] =
-        (NavigationHelper.currentContext!.locale.languageCode == 'ar')
+        (navigatorKey.currentContext!.locale.languageCode == 'ar')
         ? 'ar'
         : 'en';
 
