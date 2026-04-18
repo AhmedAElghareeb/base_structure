@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:base_structure/src/core/utils/di.dart';
 import 'package:dio/dio.dart';
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/foundation.dart';
 
 abstract class DioManager {
@@ -99,21 +100,21 @@ abstract class DioManager {
   }) {
     switch (response?.statusCode) {
       case 400:
-        return error ?? 'BadRequestFailure';
+        return error ?? 'BadRequestFailure'.tr();
       case 401:
-        return error ?? 'UnauthorizedFailure';
+        return error ?? 'UnauthorizedFailure'.tr();
       case 403:
-        return error ?? 'ForbiddenFailure';
+        return error ?? 'ForbiddenFailure'.tr();
       case 404:
-        return error ?? 'NotFoundFailure';
+        return error ?? 'NotFoundFailure'.tr();
       case 409:
-        return error ?? 'ConflictFailure';
+        return error ?? 'ConflictFailure'.tr();
       case 500:
-        return error ?? 'InternalServerErrorFailure';
+        return error ?? 'InternalServerErrorFailure'.tr();
       case 503:
-        return error ?? 'ServiceUnavailableFailure';
+        return error ?? 'ServiceUnavailableFailure'.tr();
       default:
-        return error ?? 'UnknownFailure';
+        return error ?? 'UnknownFailure'.tr();
     }
   }
 
@@ -124,21 +125,21 @@ abstract class DioManager {
   }) {
     switch (dioExceptionType) {
       case DioExceptionType.badCertificate:
-        return 'BadCertificateFailure';
+        return 'BadCertificateFailure'.tr();
       case DioExceptionType.connectionTimeout:
-        return 'ConnectTimeoutFailure';
+        return 'ConnectTimeoutFailure'.tr();
       case DioExceptionType.connectionError:
-        return 'ConnectionErrorFailure';
+        return 'ConnectionErrorFailure'.tr();
       case DioExceptionType.sendTimeout:
-        return 'SendTimeoutFailure';
+        return 'SendTimeoutFailure'.tr();
       case DioExceptionType.receiveTimeout:
-        return 'ReceiveTimeoutFailure';
+        return 'ReceiveTimeoutFailure'.tr();
       case DioExceptionType.badResponse:
         return getStatusExceptionMessage(response: response, error: error);
       case DioExceptionType.cancel:
-        return 'CancelRequestFailure';
+        return 'CancelRequestFailure'.tr();
       case DioExceptionType.unknown:
-        return 'UnKnownFailure';
+        return 'UnKnownFailure'.tr();
     }
   }
 }

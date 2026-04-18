@@ -9,13 +9,13 @@ class Validators {
   static String? validateSingleName(String? value, {String? fieldName}) {
     if (value == null || value.trim().isEmpty) {
       return 'validation.required_field'.tr(
-        namedArgs: {'field': fieldName ?? 'name'.tr()},
+        namedArgs: {'field': fieldName ?? 'validation.name'.tr()},
       );
     }
 
     final trimmedValue = value.trim();
 
-    if (trimmedValue.length < 2) {
+    if (trimmedValue.length < 3) {
       return 'validation.name_too_short'.tr();
     }
 
@@ -30,17 +30,17 @@ class Validators {
 
   /// Specific for First Name
   static String? validateFirstName(String? value) {
-    return validateSingleName(value, fieldName: 'first_name'.tr());
+    return validateSingleName(value, fieldName: 'validation.first_name'.tr());
   }
 
   /// Specific for Last Name
   static String? validateLastName(String? value) {
-    return validateSingleName(value, fieldName: 'last_name'.tr());
+    return validateSingleName(value, fieldName: 'validation.last_name'.tr());
   }
 
   /// Validates Full Name (Requires at least two words)
   static String? validateFullName(String? value) {
-    final basicError = validateSingleName(value, fieldName: 'full_name'.tr());
+    final basicError = validateSingleName(value, fieldName: 'validation.full_name'.tr());
     if (basicError != null) return basicError;
 
     final words = value!.trim().split(RegExp(r'\s+'));
