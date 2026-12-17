@@ -18,7 +18,7 @@ A robust, scalable, and maintainable Flutter application architecture following 
 ## 📱 Tech Stack
 
 ### Core Dependencies
-- **Flutter SDK**: >=3.4.0 <4.0.0 => **3.32.5**
+- **Flutter SDK**: 3.47.0 with Dart 3.13.0
 - **State Management**: [flutter_bloc](https://pub.dev/packages/flutter_bloc) ^9.1.1
 - **Routing**: [go_router](https://pub.dev/packages/go_router) ^17.0.0
 - **Dependency Injection**: [get_it](https://pub.dev/packages/get_it) ^9.2.0
@@ -94,8 +94,8 @@ lib/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Flutter SDK >=3.4.0
-- Dart SDK compatible with Flutter version
+- Flutter SDK >=3.47.0 with Dart >=3.13.0 <4.0.0
+- Android API 24+ or iOS 15.0+
 - Android Studio / VS Code with Flutter extensions
 
 ### Installation
@@ -103,7 +103,7 @@ lib/
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd code_base
+   cd base_structure
    ```
 
 2. **Install dependencies**

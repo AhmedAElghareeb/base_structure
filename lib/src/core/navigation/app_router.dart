@@ -102,7 +102,6 @@ class AppRouter {
 class DoubleBackLogic {
   static DateTime? _lastTimeBackButtonWasPressed;
   static const Duration _exitTimeDuration = Duration(seconds: 2);
-  static OverlayEntry? _exitToast;
 
   static Future<bool> onExit(BuildContext context) async {
     final now = DateTime.now();
@@ -117,11 +116,6 @@ class DoubleBackLogic {
       _showExitToast(context);
       return false;
     }
-  }
-
-  static void _removeExitToast() {
-    _exitToast?.remove();
-    _exitToast = null;
   }
 
   static void _showExitToast(BuildContext context) =>
